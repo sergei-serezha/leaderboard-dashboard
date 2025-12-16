@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Make the background nice globally */
+body {
+  background-color: #f8fafc;
+}
